@@ -1,0 +1,150 @@
+{
+  "political": [
+    {
+      "countryCode": "CU",
+      "title": "Highlights.Political.CubaReferendum2019.Title",
+      "text": "Highlights.Political.CubaReferendum2019.Text",
+      "report": "https://ooni.org/post/cuba-referendum/",
+      "explore": "/search?probe_cc=CU&test_name=web_connectivity&until=2019-02-26&domain=www.tremendanota.com&since=2019-01-31",
+      "tileColor": "#0050F0"
+    },
+    {
+      "countryCode": "VE",
+      "title": "Highlights.Political.VenezuelaCrisis2019.Title",
+      "text": "Highlights.Political.VenezuelaCrisis2019.Text",
+      "report": "https://ooni.org/post/venezuela-blocking-wikipedia-and-social-media-2019/",
+      "explore": "/search?domain=www.wikipedia.org&probe_cc=VE&test_name=web_connectivity&since=2019-01-13&until=2019-01-17",
+      "tileColor": "#00247D"
+    },
+    {
+      "countryCode": "ZW",
+      "title": "Highlights.Political.ZimbabweProtests2019.Title",
+      "text": "Highlights.Political.ZimbabweProtests2019.Text",
+      "report": "https://ooni.org/post/zimbabwe-protests-social-media-blocking-2019/",
+      "explore": "/search?probe_cc=ZW&test_name=whatsapp&since=2019-01-14&until=2019-01-17",
+      "tileColor": "#000000"
+    },
+    {
+      "countryCode": "ML",
+      "title": "Highlights.Political.MaliElection2018.Title",
+      "text": "Highlights.Political.MaliElection2018.Text",
+      "report": "https://ooni.org/post/mali-disruptions-amid-2018-election/",
+      "explore": "/search?probe_cc=ML&test_name=whatsapp&since=2018-07-26&until=2018-07-30",
+      "tileColor": "#009A00"
+    },
+    {
+      "countryCode": "ES",
+      "title": "Highlights.Political.CataloniaReferendum2017.Title",
+      "text": "Highlights.Political.CataloniaReferendum2017.Text",
+      "report": "https://ooni.org/post/internet-censorship-catalonia-independence-referendum/",
+      "explore": "/search?domain=www.referendum.legal&probe_cc=ES&test_name=web_connectivity&since=2017-09-30&until=2017-10-02",
+      "tileColor": "#c60b1e"
+    },
+    {
+      "countryCode": "IR",
+      "title": "Highlights.Political.IranProtests2018.Title",
+      "text": "Highlights.Political.IranProtests2018.Text",
+      "report": "https://ooni.org/post/2018-iran-protests/",
+      "explore": "/search?domain=www.instagram.com&probe_cc=IR&test_name=web_connectivity&since=2017-12-30&until=2018-01-02",
+      "tileColor": "#249F40"
+    },
+    {
+      "countryCode": "ET",
+      "title": "Highlights.Political.EthiopiaProtests2016.Title",
+      "text": "Highlights.Political.EthiopiaProtests2016.Text",
+      "report": "https://ooni.org/post/ethiopia-report/",
+      "explore": "/search?domain=ethsat.com&probe_cc=ET&test_name=web_connectivity&since=2016-06-15&until=2016-10-07",
+      "tileColor": "#ef2118"
+    },
+    {
+      "countryCode": "PK",
+      "title": "Highlights.Political.PakistanProtests2017.Title",
+      "text": "Highlights.Political.PakistanProtests2017.Text",
+      "report": "https://ooni.org/post/how-pakistan-blocked-social-media/",
+      "explore": "/search?domain=www.facebook.com&probe_cc=PK&test_name=web_connectivity&since=2017-11-24&until=2017-11-26",
+      "tileColor": "#0c590b"
+    }
+  ],
+  "media": [
+    {
+      "countryCode": "EG",
+      "title": "Highlights.Media.Egypt.Title",
+      "text": "Highlights.Media.Egypt.Text",
+      "report": "https://ooni.org/post/egypt-internet-censorship/",
+      "explore": "/search?domain=madamasr.com&probe_cc=EG&test_name=web_connectivity&since=2018-04-01&until=2018-07-02",
+      "tileColor": "#000000"
+    },
+    {
+      "countryCode": "VE",
+      "title": "Highlights.Media.Venezuela.Title",
+      "text": "Highlights.Media.Venezuela.Text",
+      "report": "https://ooni.org/post/venezuela-internet-censorship/#media",
+      "explore": "/search?domain=elpitazo.com&probe_cc=VE&test_name=web_connectivity&since=2018-01-01&until=2018-08-16",
+      "tileColor": "#00247D"
+    },
+    {
+      "countryCode": "SS",
+      "title": "Highlights.Media.SouthSudan.Title",
+      "text": "Highlights.Media.SouthSudan.Text",
+      "report": "https://ooni.org/post/south-sudan-censorship/#blocked-websites",
+      "explore": "/search?domain=www.sudantribune.com&probe_cc=SS&test_name=web_connectivity&since=2018-04-01&until=2018-08-01",
+      "tileColor": "#000000"
+    },
+    {
+      "countryCode": "MY",
+      "title": "Highlights.Media.Malaysia.Title",
+      "text": "Highlights.Media.Malaysia.Text",
+      "report": "https://ooni.org/post/malaysia-report/#news-media",
+      "explore": "/search?domain=www.sarawakreport.org&probe_cc=MY&test_name=web_connectivity&since=2016-09-30&until=2016-12-14",
+      "tileColor": "#010066"
+    },
+    {
+      "countryCode": "IR",
+      "title": "Highlights.Media.Iran.Title",
+      "text": "Highlights.Media.Iran.Text",
+      "report": "https://ooni.org/post/iran-internet-censorship/#news-websites",
+      "explore": "/search?domain=iranshahrnewsagency.com&probe_cc=IR&test_name=web_connectivity&since=2017-01-01&until=2017-09-04",
+      "tileColor": "#249F40"
+    }
+  ],
+  "lgbtqi": [
+    {
+      "countryCode": "ID",
+      "text": "Highlights.Lgbtqi.Indonesia.Text",
+      "report": "https://ooni.org/post/indonesia-internet-censorship/#lgbt",
+      "explore": "/search?domain=www.queernet.org&probe_cc=ID&test_name=web_connectivity&since=2017-01-01&until=2017-03-01",
+      "tileColor": "#e70011"
+    },
+    {
+      "countryCode": "IR",
+      "text": "Highlights.Lgbtqi.Iran.Text",
+      "report": "https://ooni.org/post/iran-internet-censorship/#human-rights-issues",
+      "explore": "/search?domain=www.grindr.com&probe_cc=IR&test_name=web_connectivity&since=2017-01-01&until=2017-09-04",
+      "tileColor": "#249F40"
+    },
+    {
+      "countryCode": "ET",
+      "text": "Highlights.Lgbtqi.Ethiopia.Text",
+      "report": "https://ooni.org/post/ethiopia-report/#lgbti-websites",
+      "explore": "/search?domain=www.queernet.org&probe_cc=ET&test_name=web_connectivity&since=2016-06-15&until=2016-10-07",
+      "tileColor": "#ef2118"
+    }
+  ],
+  "changes": [
+    {
+      "countryCode": "CU",
+      "text": "Highlights.Changes.Cuba.Text",
+      "tileColor": "#0050F0"
+    },
+    {
+      "countryCode": "VE",
+      "text": "Highlights.Changes.Venezuela.Text",
+      "tileColor": "#00247D"
+    },
+    {
+      "countryCode": "ET",
+      "text": "Highlights.Changes.Ethiopia.Text",
+      "tileColor": "#ef2118"
+    }
+  ]
+}
