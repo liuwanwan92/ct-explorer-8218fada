@@ -8,6 +8,7 @@ import { useMemo, useState } from 'react'
 import { FormattedMessage, useIntl } from 'react-intl'
 import { getLocalisedRegionName } from 'utils/i18nCountries'
 import { StickySubMenu } from 'components/SharedStyledComponents'
+import DataGuidePanel from 'components/DataGuidePanel'
 
 const Regions = ({ regions, countries }) => {
   return regions.map((regionCode, index) => {
@@ -164,6 +165,7 @@ const Countries = ({ countries }) => {
             <Regions regions={regions} countries={filteredCountries} />
           )
         }
+        <DataGuidePanel pageKey="Countries" />
       </div>
     </>
   )

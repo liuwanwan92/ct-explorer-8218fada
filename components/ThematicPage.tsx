@@ -7,6 +7,7 @@ import {
   StickySubMenuUpdated,
   StyledStickySubMenu,
 } from 'components/SharedStyledComponents'
+import DataGuidePanel from 'components/DataGuidePanel'
 import { Form } from 'components/dashboard/Form'
 import { MetaTags } from 'components/dashboard/MetaTags'
 import { useEffect, useState } from 'react'
@@ -129,6 +130,7 @@ const ThematicPage = ({
             )}
           </>
         )}
+        <DataGuidePanel pageKey="Thematic" concepts={['TestTypes', 'Confirmed', 'Anomaly']} />
       </div>
     </>
   )

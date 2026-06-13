@@ -9,6 +9,7 @@ import { Input, Select } from 'ooni-components'
 import { useIntl } from 'react-intl'
 import { simpleFetcher } from 'services/fetchers'
 import useSWR from 'swr'
+import DataGuidePanel from 'components/DataGuidePanel'
 
 const sortOptions = [
   { key: 'asn_asc', intlKey: 'Sort.AsnAsc' },
@@ -125,6 +126,7 @@ const Networks = () => {
             </div>
           )}
         </div>
+        <DataGuidePanel pageKey="Networks" concepts={['ProbeASN', 'MeasurementCount']} />
       </div>
     </>
   )

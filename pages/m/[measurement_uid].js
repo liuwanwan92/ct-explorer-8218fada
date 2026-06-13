@@ -18,6 +18,7 @@ import NotFound from 'components/NotFound'
 import { fetcher } from 'lib/api'
 import { getLocalisedRegionName } from 'utils/i18nCountries'
 import SpinLoader from 'components/vendor/SpinLoader'
+import DataGuidePanel from 'components/DataGuidePanel'
 
 const pageColors = {
   default: colors.blue['500'],
@@ -289,6 +290,7 @@ const Measurement = ({
                         measurementUid={measurement_uid}
                         userFeedbackItems={userFeedbackItems}
                       />
+                      <DataGuidePanel pageKey="Measurement" sections={['Overview', 'Charts', 'Difference']} concepts={['Confirmed', 'Anomaly', 'OK', 'Failed']} />
                     </div>
                   </>
                 )

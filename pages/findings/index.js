@@ -10,6 +10,7 @@ import { useRouter } from 'next/router'
 import { Input, Select } from 'ooni-components'
 import { useMemo } from 'react'
 import { useIntl } from 'react-intl'
+import DataGuidePanel from 'components/DataGuidePanel'
 
 const sortOptions = [
   { key: 'start_asc', intlKey: 'Sort.StartAsc' },
@@ -122,6 +123,7 @@ const Index = ({ incidents }) => {
             ))}
           </div>
         )}
+        <DataGuidePanel pageKey="Findings" />
       </div>
     </>
   )

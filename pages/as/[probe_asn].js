@@ -19,6 +19,7 @@ import { SectionText } from 'components/ThirdPartyDataChart'
 import { toCompactNumberUnit } from 'utils'
 import TestGroupBadge from 'components/Badge'
 import RecentMeasurements from 'components/RecentMeasurements'
+import DataGuidePanel from 'components/DataGuidePanel'
 
 const swrOptions = {
   revalidateOnFocus: false,
@@ -269,6 +270,10 @@ const NetworkDashboard = ({ probe_asn, networkName, countriesData }) => {
                     />
                   </>
                 )}
+                <DataGuidePanel
+                  pageKey="Network"
+                  concepts={['ProbeASN', 'DateRange', 'TestTypes']}
+                />
                 <RecentMeasurements query={{ probe_asn }} />
               </>
             )}

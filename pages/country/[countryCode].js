@@ -19,6 +19,7 @@ import { getLocalisedRegionName } from 'utils/i18nCountries'
 import { RegionLink } from 'pages/countries'
 import { StyledStickySubMenu } from 'components/SharedStyledComponents'
 import RecentMeasurements from 'components/RecentMeasurements'
+import DataGuidePanel from 'components/DataGuidePanel'
 import countriesData from 'data/countries.json'
 
 const availableCountryCodes = new Set(
@@ -223,6 +224,10 @@ const Country = ({ countryCode, overviewStats, reports, error }) => {
                 </div>
               </CountryContextProvider>
 
+              <DataGuidePanel
+                pageKey="Country"
+                concepts={['MeasurementCount', 'DateRange', 'TestTypes']}
+              />
               <RecentMeasurements query={{ probe_cc: countryCode }} />
             </div>
           </div>

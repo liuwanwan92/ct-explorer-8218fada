@@ -16,6 +16,7 @@ import { GridBox } from 'components/VirtualizedGrid'
 import { simpleFetcher } from 'services/fetchers'
 import { getLocalisedRegionName } from 'utils/i18nCountries'
 import RecentMeasurements from 'components/RecentMeasurements'
+import DataGuidePanel from 'components/DataGuidePanel'
 
 const CountryList = ({ countries }) => {
   const intl = useIntl()
@@ -209,6 +210,10 @@ const DomainDashboard = ({ domain, categoryCode, canonicalDomain }) => {
         {blockedCountries && (
           <BlockingCountries blockedCountries={blockedCountries} />
         )}
+        <DataGuidePanel
+          pageKey="Domain"
+          concepts={['Confirmed', 'Anomaly', 'OK', 'CategoryCodes']}
+        />
         {!!recentMeasurements?.length && (
           <RecentMeasurements
             recentMeasurements={recentMeasurements}

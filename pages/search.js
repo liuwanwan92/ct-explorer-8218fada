@@ -13,6 +13,7 @@ import FilterSidebar, {
   queryToFilterMap,
 } from 'components/search/FilterSidebar'
 import ResultsList from 'components/search/ResultsList'
+import DataGuidePanel from 'components/DataGuidePanel'
 
 const Loader = dynamic(() => import('components/search/Loader'), {
   ssr: false,
@@ -273,6 +274,10 @@ const Search = () => {
                 )}
               </>
             )}
+            <DataGuidePanel
+              pageKey="Search"
+              concepts={['Confirmed', 'Anomaly', 'OK', 'Failed', 'ProbeASN', 'ProbeCC', 'URLSharing']}
+            />
           </div>
         </div>
       </div>

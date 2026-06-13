@@ -9,6 +9,7 @@ import FormattedMarkdown from 'components/FormattedMarkdown'
 import HighlightSection from 'components/landing/HighlightsSection'
 import CoverageChart from 'components/landing/Stats'
 import highlightContent from 'components/landing/highlights.json'
+import DataGuidePanel from 'components/DataGuidePanel'
 import { toCompactNumberUnit } from 'utils'
 interface StatsItemProps {
   label: React.ReactNode
@@ -268,6 +269,11 @@ const LandingPage = ({
             />
           </div>
         </div>
+        <DataGuidePanel
+          pageKey="Landing"
+          sections={['Overview', 'Charts', 'Sharing', 'Difference']}
+          concepts={['MeasurementCount']}
+        />
       </div>
     </>
   )

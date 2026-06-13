@@ -6,6 +6,7 @@ import { FormattedMessage, useIntl } from 'react-intl'
 import MATChart from 'components/MATChart'
 import { Form } from 'components/aggregation/mat/Form'
 import Help from 'components/aggregation/mat/Help'
+import DataGuidePanel from 'components/DataGuidePanel'
 import dayjs from 'services/dayjs'
 
 const MeasurementAggregationToolkit = () => {
@@ -87,6 +88,10 @@ const MeasurementAggregationToolkit = () => {
           </h5>
           <Form onSubmit={onSubmit} query={query} />
           <MATChart query={query} />
+          <DataGuidePanel
+            pageKey="MAT"
+            concepts={['TimeGrain', 'CategoryCodes', 'ProbeASN', 'ProbeCC', 'URLSharing']}
+          />
           <div>
             <Help />
           </div>

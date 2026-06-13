@@ -10,6 +10,7 @@ import { useIntl } from 'react-intl'
 import { simpleFetcher } from 'services/fetchers'
 import useSWR from 'swr'
 import VirtualizedGrid from 'components/VirtualizedGrid'
+import DataGuidePanel from 'components/DataGuidePanel'
 
 const categoryCodes = [...getCategoryCodesMap().keys()]
 
@@ -166,6 +167,7 @@ const Domains = () => {
             <GridLoader />
           )}
         </div>
+        <DataGuidePanel pageKey="Domains" concepts={['CategoryCodes', 'MeasurementCount']} />
       </div>
     </>
   )

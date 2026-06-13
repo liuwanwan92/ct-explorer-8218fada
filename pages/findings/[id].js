@@ -3,6 +3,7 @@ import { apiEndpoints, fetcher } from 'lib/api'
 
 import NotFound from 'components/NotFound'
 import FindingDisplay from 'components/findings/FindingDisplay'
+import DataGuidePanel from 'components/DataGuidePanel'
 import { useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
@@ -47,7 +48,10 @@ const ReportView = ({ data, canonicalUrl }) => {
       </Head>
       <div className="container">
         {data ? (
-          <FindingDisplay incident={data.incident} />
+          <>
+            <FindingDisplay incident={data.incident} />
+            <DataGuidePanel pageKey="FindingDetail" sections={['Overview', 'Charts', 'Difference']} />
+          </>
         ) : (
           <NotFound
             title={intl.formatMessage({ id: 'Findings.Display.NotFound' })}
