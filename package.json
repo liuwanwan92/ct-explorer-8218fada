@@ -84,6 +84,8 @@
     "script:build-countries": "node scripts/build-countries.js",
     "script:build-translations": "node ./scripts/build-translations.js",
     "script:extract-i18n-keys": "yarn build && node ./scripts/extract-react-intl-keys.js",
+    "script:gen-docs": "node scripts/gen-docs.js",
+    "script:validate-docs": "node scripts/validate-docs.js",
     "git:getReleasesAndTags": "git tag --points-at HEAD",
     "git:getCommitSHA": "git rev-parse HEAD",
     "git:getCommitSHA:short": "git rev-parse --short HEAD",

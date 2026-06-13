@@ -1,0 +1,32 @@
+{{{meta.intro}}}
+
+{{#pages}}
+<h2 id="{{id}}">{{{title}}}</h2>
+
+**What it is.** {{{scope}}}
+
+**Why it's different.** {{{whyDifferent}}}
+
+{{#sections}}
+**{{{heading}}}** {{{body}}}
+
+{{/sections}}
+{{#hasFilters}}
+**Filters and conditions you can change**
+
+{{#filters}}
+- **{{{label}}}** (`{{{key}}}`){{#shownWhen}} — shown {{{shownWhen}}}{{/shownWhen}}: {{{note}}}
+{{/filters}}
+
+{{/hasFilters}}
+{{#hasChartCards}}
+**Outcome colours in the chart**
+
+{{#chartCards}}
+- **{{{label}}}** (`{{{key}}}`, {{{color}}}): {{{note}}}
+{{/chartCards}}
+
+{{/hasChartCards}}
+**Sharing and reopening a link.** {{{shareReopenNotes}}}
+
+{{/pages}}
