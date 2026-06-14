@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /measurement/
+Disallow: /m/
+Crawl-delay: 600
